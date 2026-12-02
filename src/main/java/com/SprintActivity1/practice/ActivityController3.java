@@ -7,6 +7,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class ActivityController3 {
     @GetMapping("/task3")
     public String sprintActivity3(){
-        return "helloo this is Jaaee";
+        return "helloo this is Jaee";
     }
 }
